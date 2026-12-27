@@ -8,5 +8,9 @@
     "graveyardshift:stone/still",
     "runic_roots:crystal/set",
     "runic_roots:crystal/growing"
+  ],
+  "resists": [
+    "fire",
+    "birds"
   ]
 }

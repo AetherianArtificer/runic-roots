@@ -8,5 +8,9 @@
   "stages": [
     "runic_roots:water/dripping",
     "runic_roots:water/gone"
+  ],
+  "resists": [
+    "fire",
+    "birds"
   ]
 }
