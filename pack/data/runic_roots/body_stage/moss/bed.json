@@ -1,0 +1,16 @@
+{
+  "schema": "graveyardshift:body_stage/v1",
+  "after_hours": 120,
+  "look": {
+    "model": "heap",
+    "texture": "minecraft:textures/block/moss_block.png"
+  },
+  "grows": [
+    "minecraft:brown_mushroom",
+    "minecraft:red_mushroom"
+  ],
+  "particles": {
+    "particle": "runic_roots:foxfire",
+    "count": 1
+  }
+}

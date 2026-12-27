@@ -1,0 +1,17 @@
+{
+  "schema": "graveyardshift:body_stage/v1",
+  "after_hours": 120,
+  "look": {
+    "model": "body",
+    "texture": "minecraft:textures/block/amethyst_block.png"
+  },
+  "grows": [
+    "minecraft:amethyst_cluster",
+    "minecraft:large_amethyst_bud",
+    "minecraft:medium_amethyst_bud"
+  ],
+  "particles": {
+    "particle": "runic_roots:arcane_glint",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "graveyardshift:corpse/v1",
+  "when": {
+    "type": "pheno:heritage",
+    "lineage": "runic_roots:dryad",
+    "min": 0.75
+  },
+  "stages": [
+    "graveyardshift:plant/fresh",
+    "runic_roots:dryad/shedding",
+    "graveyardshift:plant/sprouting",
+    "graveyardshift:plant/garden"
+  ]
+}

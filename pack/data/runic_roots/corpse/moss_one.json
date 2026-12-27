@@ -1,0 +1,14 @@
+{
+  "schema": "graveyardshift:corpse/v1",
+  "when": {
+    "type": "pheno:heritage",
+    "lineage": "runic_roots:moss_one",
+    "min": 0.75
+  },
+  "stages": [
+    "graveyardshift:fresh",
+    "graveyardshift:first_day",
+    "runic_roots:moss/mushrooms",
+    "runic_roots:moss/bed"
+  ]
+}

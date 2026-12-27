@@ -1,0 +1,13 @@
+{
+  "schema": "graveyardshift:body_stage/v1",
+  "after_hours": 24,
+  "smell": 2,
+  "grows": [
+    "minecraft:brown_mushroom",
+    "minecraft:red_mushroom"
+  ],
+  "holds": {
+    "bitofamess:pallor": 1,
+    "graveyardshift:greening": 0.7
+  }
+}

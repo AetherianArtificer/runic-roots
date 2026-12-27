@@ -1,0 +1,17 @@
+{
+  "schema": "graveyardshift:corpse/v1",
+  "when": {
+    "type": "pheno:or",
+    "conditions": [
+      {
+        "type": "pheno:rig",
+        "rig": "runic_roots:wraith"
+      },
+      {
+        "type": "pheno:rig",
+        "rig": "runic_roots:wailer"
+      }
+    ]
+  },
+  "like": "graveyardshift:spirit"
+}

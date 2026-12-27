@@ -1,0 +1,8 @@
+{
+  "schema": "graveyardshift:corpse/v1",
+  "when": {
+    "type": "pheno:rig",
+    "rig": "runic_roots:skeleton"
+  },
+  "like": "graveyardshift:bone"
+}

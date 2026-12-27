@@ -1,0 +1,16 @@
+{
+  "schema": "graveyardshift:corpse/v1",
+  "when": {
+    "type": "pheno:heritage",
+    "lineage": "runic_roots:nymph",
+    "min": 0.75
+  },
+  "stages": [
+    "runic_roots:water/dripping",
+    "runic_roots:water/gone"
+  ],
+  "resists": [
+    "fire",
+    "birds"
+  ]
+}

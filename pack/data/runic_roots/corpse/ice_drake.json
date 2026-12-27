@@ -1,0 +1,9 @@
+{
+  "schema": "graveyardshift:corpse/v1",
+  "when": {
+    "type": "pheno:heritage",
+    "lineage": "runic_roots:ice_drake",
+    "min": 0.75
+  },
+  "pace": 0.2
+}
