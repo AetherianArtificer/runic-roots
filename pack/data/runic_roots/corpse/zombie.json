@@ -1,0 +1,8 @@
+{
+  "schema": "graveyardshift:corpse/v1",
+  "when": {
+    "type": "pheno:root",
+    "root": "runic_roots:zombie"
+  },
+  "like": "graveyardshift:undead"
+}

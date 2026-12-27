@@ -1,0 +1,12 @@
+{
+  "schema": "graveyardshift:corpse/v1",
+  "when": {
+    "type": "pheno:gene",
+    "gene": "runic_roots:crystal_one/faceted_body"
+  },
+  "stages": [
+    "graveyardshift:stone/still",
+    "runic_roots:crystal/set",
+    "runic_roots:crystal/growing"
+  ]
+}

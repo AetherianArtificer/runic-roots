@@ -1,0 +1,10 @@
+{
+  "schema": "graveyardshift:corpse/v1",
+  "when": {
+    "type": "pheno:heritage",
+    "lineage": "runic_roots:zephyr",
+    "min": 0.75
+  },
+  "like": "graveyardshift:spirit",
+  "pace": 4
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "graveyardshift:corpse/v1",
+  "when": {
+    "type": "pheno:or",
+    "conditions": [
+      {
+        "type": "pheno:heritage",
+        "lineage": "runic_roots:fire_drake",
+        "min": 0.75
+      },
+      {
+        "type": "pheno:heritage",
+        "lineage": "runic_roots:demon",
+        "min": 0.75
+      }
+    ]
+  },
+  "like": "graveyardshift:ash"
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "graveyardshift:corpse/v1",
+  "when": {
+    "type": "pheno:heritage",
+    "lineage": "runic_roots:terra_drake",
+    "min": 0.75
+  },
+  "like": "graveyardshift:stone"
+}

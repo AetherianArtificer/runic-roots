@@ -1,0 +1,8 @@
+{
+  "schema": "graveyardshift:body_stage/v1",
+  "after_hours": 6,
+  "look": {
+    "model": "body",
+    "texture": "minecraft:textures/block/amethyst_block.png"
+  }
+}
