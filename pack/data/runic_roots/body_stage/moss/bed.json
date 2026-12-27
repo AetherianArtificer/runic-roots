@@ -8,5 +8,9 @@
   "grows": [
     "minecraft:brown_mushroom",
     "minecraft:red_mushroom"
-  ]
+  ],
+  "particles": {
+    "particle": "runic_roots:foxfire",
+    "count": 1
+  }
 }
